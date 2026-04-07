@@ -1,4 +1,4 @@
-/* variables pour les couleurs du thème */
+/* variables */
 :root {
     --bg-color: #0b192c;
     --main-red: #e33b4e;
@@ -49,10 +49,11 @@ body {
     background-color: #fff8e1;
     color: #856404;
     border: 1px solid #ffeeba;
+    border-left: 6px solid #ffc107;
     padding: 15px;
     margin: 20px;
     border-radius: 4px;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 /* form Sections */

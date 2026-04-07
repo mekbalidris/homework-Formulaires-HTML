@@ -147,13 +147,16 @@
                 </div>
 
                 <div class="input-group">
-                    <label for="frequence">À quelle fréquence allez-vous au cinéma actuellement ?</label>
+                <label for="frequence">À quelle fréquence allez-vous au cinéma actuellement ?</label>
                     <div class="range-container">
-                        <input type="range" id="frequence" name="frequence" min="0" max="10" value="4">
+                        
+                        <input type="range" id="frequence" name="frequence" min="0" max="10" value="4" 
+                            oninput="document.querySelector('.range-badge').innerText = this.value">
+                                
                         <span class="range-badge">4</span>
                         <span class="range-label">fois/mois</span>
                     </div>
-                </div>
+                </div>      
 
                 <div class="input-group">
                     <label for="couleur_carte">Couleur de votre carte de membre :</label>
